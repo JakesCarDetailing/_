@@ -81,11 +81,21 @@
       {
         "@type": "Offer",
         "priceCurrency": "CAD",
-        "price": "49.99",
+        "price": "1299.00",
         "itemOffered": {
           "@type": "Service",
-          "name": "Ordinary Wash",
-          "description": "Quick exterior wash: surface debris removal, touch-less soap, hand wash, towel dry."
+          "name": "Ceramic Coating \u2014 6 Year",
+          "description": "Liquid polymer coating bonded to the paint, preceded by full decontamination and a one-step paint correction. Hydrophobic, UV-blocking, gloss retained for years."
+        }
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "CAD",
+        "price": "799.99",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ceramic Coating \u2014 2\u20133 Year",
+          "description": "Liquid polymer coating bonded to the paint, preceded by full decontamination and a one-step paint correction. Hydrophobic, UV-blocking, gloss retained for years."
         }
       },
       {
@@ -173,7 +183,7 @@
       "name": "What if I book a small service but don't live nearby?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It comes down to the drive. For something small like the Ordinary Wash, we usually need 3–4 other vehicles booked in the same area to make the trip worth it. Round up a few neighbours, friends, or workmates and we'll come to you — otherwise get in touch and we'll see what we can work out."
+        "text": "It comes down to the drive. For a smaller job, we usually need 3–4 other vehicles booked in the same area to make the trip worth it. Round up a few neighbours, friends, or workmates and we'll come to you — otherwise get in touch and we'll see what we can work out."
       }
     },
     {
@@ -289,11 +299,69 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Services &amp; Pricing</span>
-        <h2>Four packages, priced by vehicle size.</h2>
+        <h2>Five services, priced by vehicle size.</h2>
         <p>Every price below comes straight from our online booking system, so what you see here is what you'll pay. Pick a package, choose your vehicle size at checkout, and book straight in.</p>
       </div>
 
       <div class="service-groups">
+        <!-- Ceramic Coating — dearest services lead the section -->
+        <div class="service-group">
+          <div class="service-group-label">
+            <h3>Ceramic Coating</h3>
+            <span>LONG-TERM PAINT PROTECTION</span>
+          </div>
+          <div class="service-grid">
+
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <h4>Ceramic Coating — 6 Year</h4>
+                <div class="service-price"><span class="from">From</span><span class="amount">$1,299.00</span></div>
+              </div>
+              <p class="service-desc">A liquid polymer bonded onto your paint that cures into a hard, glass-like outer shell. Water beads and rolls off, grime and bird droppings struggle to stick, UV gets blocked, and the gloss holds for years rather than weeks. Every coating starts with a full decontamination and a one-step paint correction, so it goes on clean, smooth paint. Applied to painted surfaces only unless you ask otherwise.</p>
+              <button class="price-toggle" type="button" data-toggle="pw-c6">See pricing by vehicle</button>
+              <div class="price-breakdown" id="pw-c6">
+                <span><b>$1,299.00</b> Coupe/Sedan</span>
+                <span><b>$1,399.00</b> Small/Mid SUV</span>
+                <span><b>$1,399.00</b> 2 Door Truck</span>
+                <span><b>$1,499.00</b> 4 Door Truck</span>
+                <span><b>$1,499.00</b> Large SUV</span>
+              </div>
+              <div class="service-meta-row">
+                <span></span>
+                <div class="service-actions">
+                  <a class="btn btn-primary btn-sm" href="https://app.urable.com/virtual-shop/gp8eAvjBryjv6zHmoeiD" target="_blank" rel="noopener">Book</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <h4>Ceramic Coating — 2–3 Year</h4>
+                <div class="service-price"><span class="from">From</span><span class="amount">$799.99</span></div>
+              </div>
+              <p class="service-desc">A liquid polymer bonded onto your paint that cures into a hard, glass-like outer shell. Water beads and rolls off, grime and bird droppings struggle to stick, UV gets blocked, and the gloss holds for years rather than weeks. Every coating starts with a full decontamination and a one-step paint correction, so it goes on clean, smooth paint. Applied to painted surfaces only unless you ask otherwise.</p>
+              <button class="price-toggle" type="button" data-toggle="pw-c2">See pricing by vehicle</button>
+              <div class="price-breakdown" id="pw-c2">
+                <span><b>$799.99</b> Coupe/Sedan</span>
+                <span><b>$899.99</b> Small/Mid SUV</span>
+                <span><b>$899.99</b> 2 Door Truck</span>
+                <span><b>$999.99</b> 4 Door Truck</span>
+                <span><b>$999.99</b> Large SUV</span>
+              </div>
+              <div class="service-meta-row">
+                <span class="service-duration">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M7 3.6V7l2.4 1.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  ~8 hrs
+                </span>
+                <div class="service-actions">
+                  <a class="btn btn-primary btn-sm" href="https://app.urable.com/virtual-shop/gp8eAvjBryjv6zHmoeiD" target="_blank" rel="noopener">Book</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
 
         <!-- Full Detail + Interior — dearest package leads the section -->
         <div class="service-group">
@@ -384,31 +452,6 @@
                 <span class="service-duration">
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M7 3.6V7l2.4 1.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
                   ~1 hr 30 min
-                </span>
-                <div class="service-actions">
-                  <a class="btn btn-primary btn-sm" href="https://app.urable.com/virtual-shop/gp8eAvjBryjv6zHmoeiD" target="_blank" rel="noopener">Book</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card reveal">
-              <div class="service-card-top">
-                <h4>Ordinary Wash</h4>
-                <div class="service-price"><span class="from">From</span><span class="amount">$49.99</span></div>
-              </div>
-              <p class="service-desc">A quick, affordable exterior refresh. We clear surface debris, apply a touch-less soap so grime never gets a chance to scratch the paint, then hand-wash with a proper wash mitt and towel-dry to finish.</p>
-              <button class="price-toggle" type="button" data-toggle="pw-1">See pricing by vehicle</button>
-              <div class="price-breakdown" id="pw-1">
-                <span><b>$49.99</b> Coupe/Sedan</span>
-                <span><b>$59.99</b> Small/Mid SUV</span>
-                <span><b>$59.99</b> Compact Truck</span>
-                <span><b>$74.99</b> 4 Door Truck</span>
-                <span><b>$74.99</b> Large SUV</span>
-              </div>
-              <div class="service-meta-row">
-                <span class="service-duration">
-                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M7 3.6V7l2.4 1.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-                  ~30 min
                 </span>
                 <div class="service-actions">
                   <a class="btn btn-primary btn-sm" href="https://app.urable.com/virtual-shop/gp8eAvjBryjv6zHmoeiD" target="_blank" rel="noopener">Book</a>
@@ -608,7 +651,7 @@
             What if I book a small service but don't live nearby?
             <span class="icon"></span>
           </button>
-          <div class="faq-a"><div class="faq-a-inner">It comes down to the drive. For something small like the Ordinary Wash, we usually need 3–4 other vehicles booked in the same area to make the trip worth it. Round up a few neighbours, friends, or workmates and we'll come to you — otherwise get in touch and we'll see what we can work out.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">It comes down to the drive. For a smaller job, we usually need 3–4 other vehicles booked in the same area to make the trip worth it. Round up a few neighbours, friends, or workmates and we'll come to you — otherwise get in touch and we'll see what we can work out.</div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">
