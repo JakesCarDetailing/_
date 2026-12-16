@@ -467,30 +467,57 @@ section {
   box-shadow: var(--shadow-lift);
   width: 100%;
   max-width: 860px;
-  overflow: hidden;
 }
 
-.quote-embed {
-  display: block;
-  /* Full-bleed inside .hero-quote: cancel the panel's 34px/38px padding so the
-     form meets the card edges, instead of reading as a second, paler card
-     floating inside the first. The panel's overflow:hidden clips it to the
-     shared corner radius. */
-  width: calc(100% + 76px);
-  margin: 26px -38px -34px;
-  border: 0;
-  border-top: 1px solid var(--line-strong);
-  background: #fff;
-  color-scheme: light;
+.contact-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-0);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.contact-row:hover {
+  border-color: var(--blue-400);
+  background: rgba(26, 102, 232, 0.12);
+}
+.contact-row svg {
+  flex: none;
+  color: var(--blue-300);
+}
+.contact-row span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+.contact-row b {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-0);
+  overflow-wrap: anywhere;
+}
+
+.hero-quote .btn-block {
+  margin-top: 20px;
 }
 
 @media (max-width: 620px) {
   .hero-quote {
     padding: 26px;
-  }
-  .quote-embed {
-    width: calc(100% + 52px);
-    margin: 22px -26px -26px;
   }
 }
 
