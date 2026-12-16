@@ -1031,7 +1031,7 @@ section {
   grid-template-columns: 20px 1fr;
   gap: 18px;
   position: relative;
-  padding-bottom: 30px;
+  padding-bottom: 22px;
 }
 .route-stop:last-child { padding-bottom: 0; }
 
